@@ -1,0 +1,29 @@
+ # Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build folders
+bin/
+obj/
+
+# NuGet
+packages/
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.temp
+
+# Others
+*.cache
+*.db
+*.sqlite
+
+# For ASP.NET
+wwwroot/lib/
